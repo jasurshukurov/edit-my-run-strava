@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+<key>InboxGroup</key><string>$(PACEFOLIO_GROUP)</string>
+<key>UIBackgroundModes</key><array><string>fetch</string></array>
+<key>BGTaskSchedulerPermittedIdentifiers</key><array><string>com.pacefolio.refresh</string></array>
+<key>CFBundleDisplayName</key><string>Pacefolio</string>
+<key>CFBundleExecutable</key><string>$(EXECUTABLE_NAME)</string>
+<key>CFBundleIdentifier</key><string>$(PRODUCT_BUNDLE_IDENTIFIER)</string>
+<key>CFBundleInfoDictionaryVersion</key><string>6.0</string>
+<key>CFBundleName</key><string>$(PRODUCT_NAME)</string>
+<key>CFBundlePackageType</key><string>APPL</string>
+<key>CFBundleShortVersionString</key><string>$(MARKETING_VERSION)</string>
+<key>CFBundleVersion</key><string>$(CURRENT_PROJECT_VERSION)</string>
+<key>LSRequiresIPhoneOS</key><true/>
+<key>UILaunchScreen</key><dict/>
+<key>UISupportedInterfaceOrientations</key><array><string>UIInterfaceOrientationPortrait</string></array>
+<key>UIFileSharingEnabled</key><true/>
+<key>LSSupportsOpeningDocumentsInPlace</key><true/>
+<key>NSLocationWhenInUseUsageDescription</key><string>Center the route editor on your current location when you tap Locate. Only points you add become part of your map.</string>
+<key>PacefolioRoutingURL</key><string>$(PACEFOLIO_ROUTING_URL)</string>
+<key>NSHealthShareUsageDescription</key><string>Read selected workouts, routes and heart rate. For run recovery, check iPhone steps and walking or running distance in your chosen time window.</string>
+<key>NSHealthUpdateUsageDescription</key><string>Save a corrected workout and its available recorded samples to Apple Health when you request it.</string>
+<key>PacefolioStravaClientID</key><string>$(PACEFOLIO_STRAVA_CLIENT_ID)</string>
+<key>PacefolioStravaOAuthServer</key><string>$(PACEFOLIO_STRAVA_OAUTH_SERVER)</string>
+<key>CFBundleURLTypes</key><array><dict><key>CFBundleURLName</key><string>com.pacefolio.app.oauth</string><key>CFBundleURLSchemes</key><array><string>pacefolio</string></array></dict></array>
+<key>CFBundleDocumentTypes</key>
+<array><dict>
+<key>CFBundleTypeName</key><string>Workout file</string>
+<key>CFBundleTypeRole</key><string>Viewer</string>
+<key>LSHandlerRank</key><string>Alternate</string>
+<key>LSItemContentTypes</key><array><string>com.pacefolio.fit</string><string>com.pacefolio.tcx</string><string>com.pacefolio.gpx</string></array>
+</dict></array>
+<key>UTImportedTypeDeclarations</key>
+<array>
+<dict><key>UTTypeIdentifier</key><string>com.pacefolio.fit</string><key>UTTypeConformsTo</key><array><string>public.data</string></array><key>UTTypeTagSpecification</key><dict><key>public.filename-extension</key><array><string>fit</string></array></dict></dict>
+<dict><key>UTTypeIdentifier</key><string>com.pacefolio.tcx</string><key>UTTypeConformsTo</key><array><string>public.xml</string></array><key>UTTypeTagSpecification</key><dict><key>public.filename-extension</key><array><string>tcx</string></array></dict></dict>
+<dict><key>UTTypeIdentifier</key><string>com.pacefolio.gpx</string><key>UTTypeConformsTo</key><array><string>public.xml</string></array><key>UTTypeTagSpecification</key><dict><key>public.filename-extension</key><array><string>gpx</string></array></dict></dict>
+</array>
+</dict>
+</plist>

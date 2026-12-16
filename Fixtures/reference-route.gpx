@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="Pacefolio" xmlns="http://www.topografix.com/GPX/1/1">
+  <rte>
+    <name>Sample loop · untimed</name>
+    <rtept lat="37.7681" lon="-122.4769"/>
+    <rtept lat="37.7693" lon="-122.4773"/>
+    <rtept lat="37.7700" lon="-122.4771"/>
+    <rtept lat="37.7708" lon="-122.4755"/>
+    <rtept lat="37.7698" lon="-122.4734"/>
+    <rtept lat="37.7689" lon="-122.4739"/>
+    <rtept lat="37.7681" lon="-122.4769"/>
+  </rte>
+</gpx>
